@@ -1,0 +1,21 @@
+# Only distribution files belong here.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/wallpaper/
+/wallpaper/*
+!/wallpaper/THIRD-PARTY-NOTICES.txt
+!/wallpaper/color-theme.js
+!/wallpaper/index.html
+!/wallpaper/koi.js
+!/wallpaper/manta-render.js
+!/wallpaper/preview.gif
+!/wallpaper/preview.jpg
+!/wallpaper/project.json
+!/wallpaper/styles.css
+!/wallpaper/version.json
+!/wallpaper/visitor-motion.js
+!/wallpaper/wallpaper-adapter.js
+!/wallpaper/water-effects.js

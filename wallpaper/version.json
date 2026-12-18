@@ -1,0 +1,13 @@
+{
+  "name": "AKA KOI",
+  "edition": "Aquarium",
+  "version": "1.4.0",
+  "date": "2026-11-16",
+  "visitorReaction": false,
+  "splash": "ascii",
+  "retrofinish": "phosphor",
+  "waterwaves": true,
+  "fishcolor": "#E23033",
+  "lightmode": false,
+  "lightBackground": "#E4E0DB"
+}

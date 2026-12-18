@@ -1,0 +1,206 @@
+{
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "fishcount": {
+        "order": 1,
+        "text": "Quantidade de carpas",
+        "type": "slider",
+        "value": 20,
+        "min": 8,
+        "max": 40,
+        "fraction": false
+      },
+      "swimspeed": {
+        "order": 2,
+        "text": "Velocidade do nado",
+        "type": "slider",
+        "value": 1,
+        "min": 0.4,
+        "max": 1.8,
+        "fraction": true,
+        "precision": 2
+      },
+      "glow": {
+        "order": 3,
+        "text": "Intensidade de brilho do acabamento",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.5,
+        "fraction": true,
+        "precision": 2
+      },
+      "chroma": {
+        "order": 4,
+        "text": "Intensidade cromática do acabamento",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.5,
+        "fraction": true,
+        "precision": 2
+      },
+      "grain": {
+        "order": 5,
+        "text": "Intensidade de grão do acabamento",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.5,
+        "fraction": true,
+        "precision": 2
+      },
+      "grid": {
+        "order": 6,
+        "text": "Grid discreto no fundo",
+        "type": "bool",
+        "value": true
+      },
+      "scanlines": {
+        "order": 7,
+        "text": "Linhas de tela retrô",
+        "type": "bool",
+        "value": true
+      },
+      "interaction": {
+        "order": 8,
+        "text": "Espantar carpas com clique",
+        "type": "bool",
+        "value": true
+      },
+      "quality": {
+        "order": 9,
+        "text": "Qualidade de renderização",
+        "type": "combo",
+        "value": "balanced",
+        "options": [
+          {
+            "label": "Econômica",
+            "value": "eco"
+          },
+          {
+            "label": "Equilibrada",
+            "value": "balanced"
+          },
+          {
+            "label": "Alta",
+            "value": "high"
+          }
+        ]
+      },
+      "showlogo": {
+        "order": 10,
+        "text": "Marca Luigy Martins",
+        "type": "bool",
+        "value": true
+      },
+      "renderstyle": {
+        "order": 11,
+        "text": "Visual do aquário",
+        "type": "combo",
+        "value": "hybrid",
+        "options": [
+          {
+            "label": "ASCII + pixels",
+            "value": "hybrid"
+          },
+          {
+            "label": "ASCII",
+            "value": "ascii"
+          },
+          {
+            "label": "Pixels",
+            "value": "pixels"
+          },
+          {
+            "label": "Círculos",
+            "value": "circles"
+          }
+        ]
+      },
+      "rarevisitors": {
+        "order": 12,
+        "text": "Visitantes raros: tubarões e manta",
+        "type": "bool",
+        "value": true
+      },
+      "sharkspecies": {
+        "order": 13,
+        "text": "Espécie do visitante",
+        "type": "combo",
+        "value": "mixed",
+        "options": [
+          {
+            "label": "Variado",
+            "value": "mixed"
+          },
+          {
+            "label": "Martelo",
+            "value": "hammerhead"
+          },
+          {
+            "label": "Mako",
+            "value": "mako"
+          },
+          {
+            "label": "Tigre",
+            "value": "tiger"
+          },
+          {
+            "label": "Manta-raia",
+            "value": "manta"
+          }
+        ]
+      },
+      "visitorinterval": {
+        "order": 14,
+        "text": "Espera mínima entre visitantes (segundos)",
+        "type": "slider",
+        "value": 40,
+        "min": 40,
+        "max": 900,
+        "fraction": false
+      },
+      "retrofinish": {
+        "order": 15,
+        "text": "Acabamento retrô",
+        "type": "combo",
+        "value": "phosphor",
+        "options": [
+          {
+            "label": "Fósforo limpo",
+            "value": "phosphor"
+          },
+          {
+            "label": "CRT suave",
+            "value": "crt"
+          }
+        ]
+      },
+      "waterwaves": {
+        "order": 16,
+        "text": "Ondas: interferência ASCII",
+        "type": "bool",
+        "value": true
+      },
+      "fishcolor": {
+        "order": 17,
+        "text": "Cor dos peixes",
+        "type": "color",
+        "value": "0.8862745098 0.1882352941 0.2"
+      },
+      "lightmode": {
+        "order": 18,
+        "text": "Modo claro",
+        "type": "bool",
+        "value": false
+      }
+    }
+  },
+  "preview": "preview.gif",
+  "title": "AKA KOI — Aquarium",
+  "description": "Aquário vermelho #e23033: nado com impulso e deslize, interações locais de cardume e visitantes martelo/mako/tigre/manta. Sem olhos; visitantes ignoram cliques. Logo opcional, ASCII/pixels/círculos, splash sem arrasto e mínimo de 40 segundos entre visitantes. Splash ASCII orgânico; Fósforo limpo padrão ou CRT suave; ondas de interferência ASCII opcionais. Cor dos peixes personalizável (padrão #E23033); modo claro #E4E0DB opcional.",
+  "type": "web",
+  "version": 0
+}
